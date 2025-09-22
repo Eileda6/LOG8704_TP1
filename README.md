@@ -1,4 +1,4 @@
-LOG8704 TP1
+LOG8704 TP1 - Équipe 02
 
 Ouvrir la scène TrainingArena.unity (Assets/Scenes/TrainingArena) puis effectuer un build en mode Android.
 
